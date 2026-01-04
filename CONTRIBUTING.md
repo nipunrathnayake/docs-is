@@ -8,11 +8,11 @@ As a contributor, here are the guidelines we would like you to follow:
 
 ## Adding Quickstart guides
 
-Please refer added sample [en/asgardeo/docs/quick-starts/react.md](en/asgardeo/docs/quick-starts/react.md). 
+Please refer to the added sample [en/asgardeo/docs/quick-starts/react.md](en/asgardeo/docs/quick-starts/react.md). 
 
 #### Example
 
-Add below frontmatter yaml block to your new file along with quick start steps with H2 headings. Which will auto convert to steps in the page.
+Add the following frontmatter YAML block to your new file along with quick start steps using H2 headings. This will automatically convert them into steps on the page.
 
 ```markdown
 ---
@@ -48,7 +48,7 @@ Some Content
 
 ## Adding Complete guides
 
-Please refer added sample [en/asgardeo/docs/complete-guides/react](en/asgardeo/docs/complete-guides/react). 
+Please refer to the added sample [en/asgardeo/docs/complete-guides/react].(en/asgardeo/docs/complete-guides/react). 
 
 Need below front-matter config in the doc file.
 
@@ -61,7 +61,7 @@ read_time: 2 mins
 ---
 ```
 
-And in define pages in `mkdocs.yaml` config file.
+Then define the pages in the mkdocs.yaml configuration file.
 
 E.g., 
 ```yaml
