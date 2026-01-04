@@ -1,11 +1,13 @@
-# WSO2 Identity Server and Asgardeo documentation
+# WSO2 Identity Server and Asgardeo Documentation
+
 
 Welcome to the WSO2 Identity Server and Asgardeo documentation repository. We welcome your contributions!
 
 - WSO2 Identity Server Docs: [https://is.docs.wso2.com/](https://is.docs.wso2.com/)
 - Asgardeo Docs: [https://wso2.com/asgardeo/docs/](https://wso2.com/asgardeo/docs/)
 
-## Table of content
+## Table of contents
+
 
 - [Run the project locally](#run-the-project-locally)
   - [With Python Virtual Environments](#with-python-virtual-environments)
@@ -31,7 +33,8 @@ You can run the Asgardeo docs and WSO2 Identity Server docs locally using Python
 
 #### Prerequisites
 >
-> To run the project locally, it requires [python](https://www.python.org/downloads/) & [pip](https://pypi.org/project/pip/).
+> To run the project locally, Python and pip are required.
+(https://www.python.org/downloads/) & [pip](https://pypi.org/project/pip/).
 >
 > - Install Python
 >
@@ -206,4 +209,4 @@ Link to survey: https://forms.gle/h5q4M3K7vyXba3bK6
 
 ## License
 
-Licenses this source under the Apache License, Version 2.0 ([LICENSE](LICENSE)), You may not use this file except in compliance with the License.
+This source is licensed under the Apache License, Version 2.0 ([LICENSE](LICENSE)). You may not use this file except in compliance with the License.
